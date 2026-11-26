@@ -83,26 +83,23 @@ This module introduces how information hiding techniques can be used both as off
 
 This module concludes the course and provides a recap. Just to say goodbye... 
 
+
 ## Seminar - Vulnerability Discovery: SAST and Fuzz Testing
 
 This seminar showcases basic information on software testing, mainly static analysis security testing and fuzz testing. The related material contains slides of the seminar as well as some reference literature. The files used in the seminar (e.g., AFL++ configuration and the tested xpdf packages) are already present in **Module 2 - Security Analysis and Modeling**. Even if the "hands on" labs done during the seminar are not strictly part of the course, the basic concepts should be known as they complete the knowledge needed to spot possible security issues and exploitable behaviors of software. 
 
+-->
+
 ## Presentations - Assignments 
 
-This folder contains the .pdf version of the assignments needed to skip part of the final exam. Each team prepared and presented a small monograph on a well-defined topic (e.g., a defensive technique, threat, attack campaign, or emerging hazard) that has been introduced during the lectures. Presentations are part of the course material since they offer alternative viewpoints or an in-depth analysis of major cybersecurity aspects. 
+This folder contains the .pdf version of the assignments needed to skip part of the final exam. Each team prepared a small monograph on a well-defined topic that has been presented during the lectures. This material offers alternative viewpoints or an in-depth analysis of major cybersecurity aspects and should be considered part of the course. The folder also contains presentations delivered in the past editions of the course (e.g., ransomware attacks, analysis of Sunburst, Carbanak and Wannacry, and security of AI-based development tools). 
 
-Covered topics are: 
+Covered topics for the current year are: 
 
-- The CryptoLocker Ransomware
-- Static Analysis and Software Supply Chain Security
-- Analysis of Sunburst 
-- Technical and Economical Analysis of Carbanak
-- The WannaCry Ransomware
-- Software Supply Chain attacks and SolarWinds
-- ARP Spoofing and Man-in-the-Middle Attacks
-- Security Risks of AI-assisted Software Development
+- Analysis of Log4Shell (CVE-2021-44228)
+- The XZ Utils Backdoor (CVE-2024-3094)
 
--->
+🙏🏻 Slides and ideas belong to their respective authors. Many thanks to them for sharing.
 
 ## Acknowledgments 
 
