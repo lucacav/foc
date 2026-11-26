@@ -98,6 +98,7 @@ Covered topics for the current year are:
 
 - Analysis of Log4Shell (CVE-2021-44228)
 - The XZ Utils Backdoor (CVE-2024-3094)
+- How vulnerabilities evolve in Docker images
 
 🙏🏻 Slides and ideas belong to their respective authors. Many thanks to them for sharing.
 
