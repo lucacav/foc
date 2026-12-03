@@ -102,6 +102,7 @@ Covered topics for the current year are:
 - How vulnerabilities evolve in Docker images
 - Analysis of Mirai botnet 
 - Steganography applied to AI methods
+- Essay on DNS tunneling & covert channels
 
 🙏🏻 Slides and ideas belong to their respective authors. Many thanks to them for sharing.
 
