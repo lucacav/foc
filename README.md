@@ -97,8 +97,11 @@ This folder contains the .pdf version of the assignments needed to skip part of 
 Covered topics for the current year are: 
 
 - Analysis of Log4Shell (CVE-2021-44228)
-- The XZ Utils Backdoor (CVE-2024-3094)
+- The XZ Utils backdoor (CVE-2024-3094)
+- The SmoothOperator supply chain attack
 - How vulnerabilities evolve in Docker images
+- Analysis of Mirai botnet 
+- Steganography applied to AI methods
 
 🙏🏻 Slides and ideas belong to their respective authors. Many thanks to them for sharing.
 
