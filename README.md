@@ -77,18 +77,19 @@ This module introduces how information hiding techniques can be used both as off
 
 **DISCLAIMER:** concepts belonging to this module are at the intersection between industry and research. The idea here is to present advanced techniques that require a "nice thinking" to be faced and to underline that *ambiguities* and *imperfect isolation* may be exploited by an attacker.
 
-<!--
+
 
 ## Module 7 - Conclusions
 
 This module concludes the course and provides a recap. Just to say goodbye... 
 
 
+
 ## Seminar - Vulnerability Discovery: SAST and Fuzz Testing
 
-This seminar showcases basic information on software testing, mainly static analysis security testing and fuzz testing. The related material contains slides of the seminar as well as some reference literature. The files used in the seminar (e.g., AFL++ configuration and the tested xpdf packages) are already present in **Module 2 - Security Analysis and Modeling**. Even if the "hands on" labs done during the seminar are not strictly part of the course, the basic concepts should be known as they complete the knowledge needed to spot possible security issues and exploitable behaviors of software. 
+This folder contains material for the seminar held in the 2025/2026 edition of the course and provides basic information on software testing, mainly static security testing and fuzz testing. The files used in the seminar (e.g., AFL++ configuration and the tested xpdf packages) are already present in **Module 2 - Security Analysis and Modeling**. The basic concepts of the seminar should be known as they complete the knowledge needed to spot possible security issues and exploitable behaviors of software. 
 
--->
+
 
 ## Presentations - Assignments 
 
