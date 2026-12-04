@@ -100,6 +100,7 @@ Covered topics for the current year are:
 - The XZ Utils backdoor (CVE-2024-3094)
 - The SmoothOperator supply chain attack
 - How vulnerabilities evolve in Docker images
+- Analysis of a malicious version of LiteLLM
 - Analysis of Mirai botnet 
 - Steganography applied to AI methods
 - Essay on DNS tunneling & covert channels
